@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta VetPet-Kiana — Fresh Teal & Soft Mint */
+  --color-teal-950: #06231f;
+  --color-teal-900: #0b332c;
+  --color-teal-800: #0f4a3f;
+  --color-teal-700: #146354;
+  --color-teal-600: #1a7d69;
+  --color-teal-500: #21987e;
+  --color-teal-400: #3fb59a;
+  --color-teal-300: #7ecfba;
+  --color-mint-500: #6fd7b8;
+  --color-mint-400: #8fe0c6;
+  --color-mint-300: #b4ebd7;
+  --color-mint-200: #d6f4e8;
+  --color-mint-100: #eefaf4;
+  --color-mint-50: #f6fdfa;
+  --color-sand-100: #f4f2ea;
+  --color-ink-900: #1c2b28;
+  --color-ink-700: #35473f;
+  --color-ink-500: #5b6f67;
+  --color-ink-300: #94a39d;
+
+  --color-status-pendiente: #c8912b;
+  --color-status-pendiente-bg: #fbf1de;
+  --color-status-confirmada: #2f6fb0;
+  --color-status-confirmada-bg: #e5eef8;
+  --color-status-proceso: #6a4fae;
+  --color-status-proceso-bg: #eee8fa;
+  --color-status-finalizada: #1a7d69;
+  --color-status-finalizada-bg: #e3f5ee;
+  --color-status-cancelada: #b3413b;
+  --color-status-cancelada-bg: #fbe7e5;
+
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+
+  --radius-card: 1rem;
+}
+
+* {
+  border-color: var(--color-mint-200);
+}
+
+html, body {
+  background-color: var(--color-mint-50);
+  color: var(--color-ink-900);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background-color: var(--color-mint-300);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-teal-500);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: var(--color-mint-300);
+  border-radius: 999px;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+  animation: fade-in 0.25s ease-out;
+}

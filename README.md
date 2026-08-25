@@ -2,8 +2,7 @@
 
 Este paquete contiene los dos componentes del proyecto:
 
-- **VetPet-Kiana-FrontEnd/** → React + Tailwind + shadcn (lo que se debe entregar
-  como "Proyecto React completamente funcional"). Ver su propio `README.md` para
+- **VetPet-Kiana-FrontEnd/** → React + Tailwind + shadcn. Ver su propio `README.md` para
   instalación, cuentas de prueba y el detalle de qué módulo del enunciado cubre
   cada pantalla.
 - **VetPet-Kiana-API/** → El API de citas suministrado por el curso
@@ -11,12 +10,7 @@ Este paquete contiene los dos componentes del proyecto:
   ni en su Base de Datos. Su `prisma/seed.ts` fue extendido (no reemplazado) con
   el catálogo de datos iniciales temáticos de VetPet-Kiana: especialidades,
   servicios, complementos, empleados, clientes, horarios, restricciones y citas
-  de ejemplo, cumpliendo los mínimos que exige el enunciado y dejando listos los
-  casos que pide la lista de verificación previa a la defensa (un servicio y un
-  empleado sin citas asociadas, restricciones activas para forzar un rechazo, etc.).
-
-Esta versión **no incluye el módulo de Adopciones** (se retiró a pedido); el
-módulo de Donaciones se mantiene como funcionalidad adicional de la clínica.
+  de ejemplo.
 
 ## Orden de instalación recomendado
 
